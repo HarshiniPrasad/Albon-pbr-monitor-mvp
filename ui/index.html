@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALBON PBR Monitor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>ALBON Photobioreactor — Remote Monitor</h1>
+        <div id="connection-status" class="status connected">● Connected</div>
+    </header>
+
+    <main>
+        <section id="sensors">
+            <h2>Sensors</h2>
+            <div class="card-grid" id="sensor-cards"></div>
+        </section>
+
+        <section id="actuators">
+            <h2>Actuators</h2>
+            <div class="card-grid" id="actuator-cards"></div>
+        </section>
+    </main>
+
+    <!-- Command confirmation dialog -->
+    <dialog id="confirm-dialog">
+        <h3>Confirm Command</h3>
+        <p id="confirm-message"></p>
+        <div class="dialog-actions">
+            <button id="confirm-cancel">Cancel</button>
+            <button id="confirm-ok" class="primary">Execute</button>
+        </div>
+    </dialog>
+
+    <!-- Toast notifications -->
+    <div id="toast-container"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
